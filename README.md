@@ -138,7 +138,7 @@ krikbuzz-live/
 Clone the repository:
 
 ```bash
-git clone 
+git clone https://github.com/lasyarbs/krikbuzz-live.git
 
 cd krikbuzz-live
 ```
